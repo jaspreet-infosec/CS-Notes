@@ -145,5 +145,3 @@ The information is typically output in a structured format that lists each type 
 - **API Documentation:** Refer to the documentation for each API you plan to use with theHarvester (e.g., Shodan, VirusTotal).
 
 ---
-
-This documentation should give you a solid understanding of how to install, configure, and use theHarvester tool for OSINT activities.
