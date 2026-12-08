@@ -194,4 +194,4 @@ In 2010, Twitter was found vulnerable to a CSRF attack where an attacker could t
 
 ### Conclusion
 
-**CSRF** is a serious vulnerability that can have devastating effects if not mitigated properly. To prevent CSRF attacks, web developers should implement CSRF tokens
+**CSRF** is a serious vulnerability that can have devastating effects if not mitigated properly. To prevent CSRF attacks, web developers should implement CSRF tokens.
